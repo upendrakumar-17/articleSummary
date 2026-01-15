@@ -1,0 +1,95 @@
+.sub-navbar {
+    background: transparent;
+    box-shadow: none;
+    position: sticky;
+    top: 64px;
+    /* Height of main navbar */
+    z-index: 999;
+    padding: 1rem 0;
+}
+
+.sub-navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.page-name {
+    color: var(--text-color);
+    font-size: 2rem;
+    margin: 0;
+    font-weight: 600;
+}
+
+.sub-navbar .search-container {
+    position: relative;
+    flex: 1;
+    max-width: 300px;
+    min-width: 250px;
+}
+
+.sub-navbar .search-input {
+    width: 100%;
+    padding: 0.75rem 3rem 0.75rem 1rem;
+    border: 2px solid var(--border-color);
+    background: var(--card-bg);
+    color: var(--text-color);
+    border-radius: 25px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.sub-navbar .search-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    background: var(--card-bg);
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.sub-navbar .search-input::placeholder {
+    color: #999;
+}
+
+.sub-navbar .search-icon {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-secondary);
+    pointer-events: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .page-name {
+        font-size: 1.5rem;
+    }
+
+    .sub-navbar-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .sub-navbar .search-container {
+        width: 100%;
+        max-width: 100%;
+        min-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .sub-navbar-container {
+        padding: 0 1rem;
+    }
+
+    .page-name {
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,28 @@
+# Intependent sub-project dependencies
+node_modules/
+
+# Environment variables
+backend\.env
+backend\.env
+.env
+**/.env
+**/*.local
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.suo
+*.sln
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS specific files
+.DS_Store
+Thumbs.db
